@@ -4,4 +4,4 @@ In addition to the core methods (`signal`, `computed`, `batch`, `untracked`, `ef
 
 When used in Flutter there is a `watch` extension that can rebuild the nearest widget on value changes.
 
-[Dart pad example](https://dartpad.dev/?id=d5f16f6be22e716d90419e41d10f28)
+[DartPad example](https://dartpad.dev/?id=d5f16f6be22e716d90419e41d10f281a)
